@@ -1,0 +1,23 @@
+@ExcelRunner.Api_HostAddress = http://localhost:5200
+
+GET {{ExcelRunner.Api_HostAddress}}/health
+Accept: application/json
+
+###
+
+POST {{ExcelRunner.Api_HostAddress}}/run
+Content-Type: application/json
+
+{
+  "inputs": {
+    "InitialValue": 1000000,
+    "GrowthRate": 0.015,
+    "Volatility": 0.05,
+    "SeasonalityAmplitude": 0.10,
+    "SeasonalityPeriod": 12,
+    "DiscountRateAnnual": 0.12,
+    "TaxRate": 0.30,
+    "MaxPeriods": 20000
+  },
+  "includeDetail": true
+}

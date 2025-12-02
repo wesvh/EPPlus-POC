@@ -1,0 +1,68 @@
+############################
+# Build output
+############################
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.log
+*.pdb
+
+############################
+# User-specific files
+############################
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+############################
+# IDE settings
+############################
+.vscode/
+.idea/
+*.sln.iml
+
+############################
+# Packages
+############################
+packages/
+*.nupkg
+*.snupkg
+
+############################
+# Test and coverage output
+############################
+TestResult*/
+TestResults/
+*.coverage
+*.coveragexml
+*.trx
+coverage*/
+.coverage/
+
+############################
+# ASP.NET / EF artifacts
+############################
+*.dbmdl
+*.bak
+*.ldf
+
+############################
+# OS junk
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Office temp files
+############################
+~$*.xls
+~$*.xlsx
+
+############################
+# Local config overrides
+############################
+appsettings.*.local.json

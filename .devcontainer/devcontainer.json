@@ -1,0 +1,21 @@
+{
+  "name": "excel-runner",
+  "image": "mcr.microsoft.com/dotnet/sdk:8.0",
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  },
+  "postCreateCommand": "dotnet restore",
+  "remoteEnv": {
+    "ASPNETCORE_ENVIRONMENT": "Development"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-dotnettools.csharp"
+      ]
+    }
+  },
+  "mounts": [
+    "source=${localWorkspaceFolder}/ExcelRunner.Api/Templates,target=/workspace/ExcelRunner.Api/Templates,type=bind,consistency=cached"
+  ]
+}
